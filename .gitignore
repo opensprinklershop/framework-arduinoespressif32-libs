@@ -1,3 +1,15 @@
 lib.backup.*
 .DS_Store
 .piopm
+
+# Binaries / object files
+*.a
+*.o
+*.obj
+*.elf
+*.bin
+*.so
+*.dylib
+*.dll
+*.exe
+*.lib
